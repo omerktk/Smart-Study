@@ -1,37 +1,15 @@
-```
-https://www.mediafire.com/file/85k3emqv6b8f4n0/Code-Legacy.rar/file
-User Manual for Smart-Study Mobile App by Team Code-Legacy.
+# Smart-Study (Android Classroom & Academic Management App)
 
-------------------------------------------------------
--Teacher Panel
-*Teacher can Register and Login.
-*Teacher can add, view and delete Students.
-*Teacher can add, view and delete Study Material for Students.
-*Teacher can add, view and delete Students Yearly Report(Marks) of Students.
+An Android (Java + Firebase) mobile application built for teachers, students, and parents to manage study materials and yearly academic progress reports.
 
--Teacher Account For Testing
-*Name : Sir Talha
-*Email : 1@mail.com
-*Pass : 1@mail.com
+## Features
 
-------------------------------------------------------
--Student Panel
-*Student can Login the account given by Teacher.
-*Student can see study material uploaded by Teacher.
-*Student can see his/her Yearly Report.
+- **Teacher Panel:** Register/login, manage student records, upload study materials, and publish yearly student reports.
+- **Student Panel:** Sign in with teacher-issued credentials, view study materials, and inspect academic reports.
+- **Parent Panel:** Register/login and look up student yearly reports by roll number.
 
--Student Account For Testing
-*Name : Muhammad Omer
-*Email : 2@mail.com
-*Pass : 2@mail.com
+## Setup
 
-------------------------------------------------------
--Parent Panel
-*Parent can Register and Login.
-*Parent can see Student Yearly Reports by searching Student Role Number.
-
--Parent Account For Testing
-*Name : Akhter Hussain
-*Email : 3@mail.com
-*Pass : 3@mail.com
-```
+1. Create a Firebase project and download your `google-services.json`.
+2. Place `google-services.json` inside `app/` (see `app/google-services.json.example`; excluded from Git via `.gitignore`).
+3. Open in Android Studio and run on an emulator or physical Android device.
